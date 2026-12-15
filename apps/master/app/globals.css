@@ -1,0 +1,183 @@
+@import "tailwindcss";
+@source "../../../packages/shared/src/components";
+
+@layer base {
+  :root,
+  .dark {
+    /* ==========================================================================
+       CafeSync Platform Master Design Tokens (Warm Light Brown Theme)
+       ========================================================================== */
+    --background: #EFE8E1;
+    --foreground: #3E2723;
+
+    --card: #FAF6F2;
+    --card-foreground: #3E2723;
+
+    --popover: #FAF6F2;
+    --popover-foreground: #3E2723;
+
+    --primary: #8D5B4C;
+    --primary-foreground: #FFFFFF;
+
+    --secondary: #B46D31;
+    --secondary-foreground: #FFFFFF;
+
+    --muted: #E5D8CD;
+    --muted-foreground: #6D4C41;
+
+    --accent: #DFCFBE;
+    --accent-foreground: #3E2723;
+
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+
+    --border: #CBB6A2;
+    --input: #CBB6A2;
+    --ring: #8D5B4C;
+
+    --radius: 0.5rem;
+    --font-brand: var(--font-brand-montserrat), var(--font-brand-poppins), system-ui, -apple-system, sans-serif;
+
+    /* Brand Primary & Secondary Overrides for Master components */
+    --brand-primary: #8D5B4C;
+    --brand-primary-rgb: 141, 91, 76;
+    --brand-primary-foreground: #FFFFFF;
+    --brand-secondary: #B46D31;
+    --brand-accent: #C68846;
+    --brand-ink: #8D5B4C;
+    --brand-banner-foreground: #FFFFFF;
+
+    --surface-bg: #EFE8E1;
+    --surface-card: #FAF6F2;
+    --surface-text: #3E2723;
+    --surface-muted: #E5D8CD;
+    --surface-muted-text: #6D4C41;
+    --surface-border: #CBB6A2;
+
+    --sidebar-bg: #E5D8CD;
+    --sidebar-text: #3E2723;
+    --sidebar-muted-text: #6D4C41;
+    --sidebar-border: #CBB6A2;
+    --sidebar-active-bg: #8D5B4C;
+    --sidebar-active-text: #FFFFFF;
+    --sidebar-hover-bg: #DAC9B9;
+
+    --table-header-bg: #E0D3C4;
+    --table-header-text: #3E2723;
+
+    --chart-1: #8D5B4C;
+    --chart-2: #B46D31;
+    --chart-3: #C68846;
+    --chart-4: #6D4C41;
+    --chart-5: #3E2723;
+  }
+}
+
+body {
+  background-color: #EFE8E1 !important;
+  color: #3E2723 !important;
+  min-height: 100vh;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-brand-montserrat), var(--font-brand-poppins), system-ui, -apple-system, sans-serif;
+  color: #3E2723;
+}
+
+/* Master App Theme Mappings for standard Tailwind utilities */
+.bg-white,
+.bg-white\/95,
+.bg-card {
+  background-color: #FAF6F2 !important;
+  color: #3E2723 !important;
+}
+
+.bg-slate-50,
+.bg-slate-50\/50,
+.bg-slate-50\/60,
+.bg-slate-50\/75,
+.bg-slate-50\/80 {
+  background-color: #E8DFD5 !important;
+}
+
+.bg-slate-100 {
+  background-color: #E0D3C4 !important;
+}
+
+.hover\:bg-slate-50:hover,
+.hover\:bg-slate-100:hover {
+  background-color: #DAC9B9 !important;
+}
+
+.text-slate-900,
+.text-slate-950,
+.text-slate-800 {
+  color: #3E2723 !important;
+}
+
+.text-slate-700,
+.text-slate-600 {
+  color: #4E342E !important;
+}
+
+.text-slate-500,
+.text-slate-400 {
+  color: #6D4C41 !important;
+}
+
+.border-slate-200,
+.border-slate-300,
+.border-slate-100,
+.border-border {
+  border-color: #CBB6A2 !important;
+}
+
+.divide-slate-100 > :not(:last-child),
+.divide-slate-200 > :not(:last-child) {
+  border-color: #CBB6A2 !important;
+}
+
+/* Master buttons mapping */
+.bg-slate-900 {
+  background-color: #8D5B4C !important;
+  color: #FFFFFF !important;
+}
+
+.hover\:bg-slate-800:hover,
+.hover\:bg-slate-900:hover {
+  background-color: #734032 !important;
+  color: #FFFFFF !important;
+}
+
+/* Inputs, Textareas, Selects in Master */
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+select,
+textarea {
+  background-color: #FFFFFF !important;
+  color: #3E2723 !important;
+  border-color: #CBB6A2 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(109, 76, 65, 0.6) !important;
+}
+
+/* Master Tables */
+table thead tr {
+  background-color: #E0D3C4 !important;
+  border-bottom-color: #CBB6A2 !important;
+}
+
+table thead th {
+  color: #3E2723 !important;
+}
+
+table tbody tr {
+  border-bottom-color: #CBB6A2 !important;
+}
+
+table tbody tr:hover {
+  background-color: #E8DFD5 !important;
+}

@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3djly_r9x9446.js"
+3:"/_next/static/chunks/2q3rmyctnlu6s.js"
+4:"/_next/static/chunks/0w_ulq2qs9c9n.js"
+5:"/_next/static/chunks/02rc5glsvl-hh.js"
+6:"/_next/static/chunks/07bihk3l4wrs7.js"
+7:"/_next/static/chunks/34imn5mioaslo.js"
+8:"/_next/static/chunks/0p0d4pr5zy378.js"
+9:"ReactQueryProvider"
+a:I[47297,["$2","$3","$4","$5","$6","$7","$8"],"$9"]
+b:I[79654,["$2","$3","$4","$5","$6","$7","$8"],"AuthProvider"]
+c:"ClientThemeProvider"
+d:I[57728,["$2","$3","$4","$5","$6","$7","$8"],"$c"]
+e:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+f:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+10:"/_next/static/chunks/12p84h78x8vgw.js"
+11:I[53951,["$2","$3","$4","$5","$6","$7","$8","$10"],"default"]
+12:I[28114,["$2","$3","$4","$5","$6","$7","$8"],"Toaster"]
+18:"/_next/static/chunks/25oxwhz4yriwm.js"
+19:I[85909,["$2","$3","$4","$5","$6","$7","$8","$18"],"default"]
+1a:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$1d"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$20"]
+23:I[68027,["$2","$3","$4","$5","$6","$7","$8"],"default",1]
+:HL["/_next/static/chunks/3e6kut1w2t__7.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+14:X
+17:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L19",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/25oxwhz4yriwm.js","async":true,"nonce":"$undefined"}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":false,"v":null}}]]
+16:[["children",{"s":{"n":"slug","t":"d","k":"_placeholder","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q17"}]]
+15:[["children",{"s":"login","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"(auth)","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L11",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+0:{"P":null,"c":["","login","_placeholder",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3e6kut1w2t__7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3djly_r9x9446.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2q3rmyctnlu6s.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0w_ulq2qs9c9n.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/02rc5glsvl-hh.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/07bihk3l4wrs7.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/_next/static/chunks/34imn5mioaslo.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/_next/static/chunks/0p0d4pr5zy378.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"h-full OnAYVW_variable pwtHKG_variable MrKn9a_variable xSnK5G_variable HhF0ga_variable _3rf8UW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(function() {\n  try {\n    var slug = localStorage.getItem('cafesync_current_brand_slug');\n    if (!slug) return;\n    var cached = localStorage.getItem('cafesync_theme_' + slug);\n    if (cached) {\n      var data = JSON.parse(cached);\n      if (data.mode === 'dark') {\n        document.documentElement.classList.add('dark');\n      } else if (data.mode === 'light') {\n        document.documentElement.classList.remove('dark');\n      }\n      if (data.cssVars) {\n        var root = document.documentElement;\n        for (var key in data.cssVars) {\n          root.style.setProperty(key, data.cssVars[key]);\n        }\n      }\n    }\n  } catch(e) {}\n})();\n"}}]}],["$","body",null,{"className":"min-h-full flex flex-col font-sans","children":["$","$La",null,{"children":["$","$Lb",null,{"children":["$","$Ld",null,{"children":[["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L11",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L12",null,{"position":"top-right","richColors":true}]]}]}]}]}]]}]]}],"p":false,"v":null},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$23",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3e6kut1w2t__7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"BEJ-2nHkPhEhMnXi0Zwiv"}
+14:C
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
+1c:null
+22:[["$","title","0",{"children":"CafeSync | Shop Manager Portal"}],["$","meta","1",{"name":"description","content":"CafeSync Shop Manager & Outlet Register Management Platform"}],["$","link","2",{"rel":"shortcut icon","href":"/brand/cafesync-favicon-64.png"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/brand/cafesync-favicon-64.png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/brand/cafesync-icon-192.png"}],["$","$L24","6",{}]]

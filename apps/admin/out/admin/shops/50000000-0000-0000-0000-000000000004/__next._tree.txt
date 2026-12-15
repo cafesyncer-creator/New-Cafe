@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/1niisrg7y-7w_.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"50000000-0000-0000-0000-000000000004","s":["detail"]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"shops","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"admin","h":100,"c":"$Q2"}]]
+0:{"b":"emvD_-zZ3niPWxk14g8ZQ","t":{"t":{"s":"","h":88,"c":"$Q1"}}}

@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3djly_r9x9446.js"
+3:"/_next/static/chunks/2q3rmyctnlu6s.js"
+4:"/_next/static/chunks/0w_ulq2qs9c9n.js"
+5:"/_next/static/chunks/02rc5glsvl-hh.js"
+6:"/_next/static/chunks/07bihk3l4wrs7.js"
+7:"/_next/static/chunks/34imn5mioaslo.js"
+8:"/_next/static/chunks/0p0d4pr5zy378.js"
+9:"ReactQueryProvider"
+a:I[47297,["$2","$3","$4","$5","$6","$7","$8"],"$9"]
+b:I[79654,["$2","$3","$4","$5","$6","$7","$8"],"AuthProvider"]
+c:"ClientThemeProvider"
+d:I[57728,["$2","$3","$4","$5","$6","$7","$8"],"$c"]
+e:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+f:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+10:"/_next/static/chunks/12p84h78x8vgw.js"
+11:I[53951,["$2","$3","$4","$5","$6","$7","$8","$10"],"default"]
+12:I[28114,["$2","$3","$4","$5","$6","$7","$8"],"Toaster"]
+16:"LoadingBoundaryProvider"
+17:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"$16"]
+24:"ViewportBoundary"
+25:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
+:HL["/_next/static/chunks/3e6kut1w2t__7.css","style"]
+14:X
+20:X
+20:C
+21:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L22","p":"$@23","v":null,"s":"$14"}}]]
+1d:[["children",{"s":"summary","h":96,"d":{"r":"$L1e","p":"$@1f","v":"$20","s":"$14"},"c":"$Q21"}]]
+15:[["children",{"s":"shop","h":100,"d":{"r":["$","$L17",null,{"loading":[["$","div","l",{"className":"p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto space-y-5 animate-pulse","children":[["$","div",null,{"className":"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-3 border-b border-slate-200","children":[["$","div",null,{"className":"space-y-2","children":[["$","div",null,{"className":"h-7 w-60 rounded-md bg-slate-200"}],["$","div",null,{"className":"h-4 w-72 max-w-full rounded bg-slate-100"}]]}],["$","div",null,{"className":"h-10 w-44 rounded-lg bg-slate-200"}]]}],["$","div",null,{"className":"grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4","children":[["$","div","0",{"className":"rounded-lg border p-4 space-y-2.5","style":{"backgroundColor":"var(--surface-card, #ffffff)","borderColor":"var(--surface-border, #e2e8f0)"},"children":[["$","div",null,{"className":"h-3.5 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-7 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-3 w-28 rounded bg-slate-100"}]]}],["$","div","1",{"className":"rounded-lg border p-4 space-y-2.5","style":{"backgroundColor":"var(--surface-card, #ffffff)","borderColor":"var(--surface-border, #e2e8f0)"},"children":[["$","div",null,{"className":"h-3.5 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-7 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-3 w-28 rounded bg-slate-100"}]]}],["$","div","2",{"className":"rounded-lg border p-4 space-y-2.5","style":{"backgroundColor":"var(--surface-card, #ffffff)","borderColor":"var(--surface-border, #e2e8f0)"},"children":[["$","div",null,{"className":"h-3.5 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-7 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-3 w-28 rounded bg-slate-100"}]]}],["$","div","3",{"className":"rounded-lg border p-4 space-y-2.5","style":{"backgroundColor":"var(--surface-card, #ffffff)","borderColor":"var(--surface-border, #e2e8f0)"},"children":[["$","div",null,{"className":"h-3.5 w-24 rounded bg-slate-200"}],["$","div",null,{"className":"h-7 w-24 rounded bg-slate-200"}],"$L18"]}]]}],"$L19","$L1a"]}],[],null],"children":"$L1b"}],"p":"$@1c","v":null,"s":"$14"},"c":"$Q1d"}]]
+0:{"t":{"t":{"s":"","h":88,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3e6kut1w2t__7.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3djly_r9x9446.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2q3rmyctnlu6s.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0w_ulq2qs9c9n.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/02rc5glsvl-hh.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/07bihk3l4wrs7.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/34imn5mioaslo.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/0p0d4pr5zy378.js","async":true}]],["$","html",null,{"lang":"en","className":"h-full OnAYVW_variable pwtHKG_variable MrKn9a_variable xSnK5G_variable HhF0ga_variable _3rf8UW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(function() {\n  try {\n    var slug = localStorage.getItem('cafesync_current_brand_slug');\n    if (!slug) return;\n    var cached = localStorage.getItem('cafesync_theme_' + slug);\n    if (cached) {\n      var data = JSON.parse(cached);\n      if (data.mode === 'dark') {\n        document.documentElement.classList.add('dark');\n      } else if (data.mode === 'light') {\n        document.documentElement.classList.remove('dark');\n      }\n      if (data.cssVars) {\n        var root = document.documentElement;\n        for (var key in data.cssVars) {\n          root.style.setProperty(key, data.cssVars[key]);\n        }\n      }\n    }\n  } catch(e) {}\n})();\n"}}]}],["$","body",null,{"className":"min-h-full flex flex-col font-sans","children":["$","$La",null,{"children":["$","$Lb",null,{"children":["$","$Ld",null,{"children":[["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}],"notFound":[["$","$L11",null,{}],[]]}],["$","$L12",null,{"position":"top-right","richColors":true}]]}]}]}]}]]}]]}],"p":"$@13","v":null,"s":"$14"},"c":"$Q15"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CafeSync | Shop Manager Portal"}],["$","meta","1",{"name":"description","content":"CafeSync Shop Manager & Outlet Register Management Platform"}],["$","link","2",{"rel":"shortcut icon","href":"/brand/cafesync-favicon-64.png"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/brand/cafesync-favicon-64.png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/brand/cafesync-icon-192.png"}],["$","$L29","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2a","v":null,"s":"$14"}},"a":"$@2b","u":"$@2c","b":"BEJ-2nHkPhEhMnXi0Zwiv"}
+2d:"ClientSegmentRoot"
+2e:I[92825,["$2","$3","$4","$5","$6","$7","$8"],"$2d"]
+2f:"/_next/static/chunks/3f22vn_dsdguk.js"
+30:I[20256,["$2","$3","$4","$5","$6","$7","$8","$2f"],"default"]
+32:I[47257,["$2","$3","$4","$5","$6","$7","$8"],"ClientPageRoot"]
+33:"/_next/static/chunks/1thrzb4koxj0z.js"
+34:"/_next/static/chunks/21yi8do83p9ou.js"
+35:"/_next/static/chunks/2sv797ru7kx31.js"
+36:"/_next/static/chunks/1_ril5d9q5l-u.js"
+37:I[73494,["$2","$3","$4","$5","$6","$7","$8","$2f","$33","$34","$35","$36"],"default"]
+3a:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+18:["$","div",null,{"className":"h-3 w-28 rounded bg-slate-100"}]
+19:["$","div",null,{"className":"rounded-lg border p-4 space-y-3","style":{"backgroundColor":"var(--surface-card, #ffffff)","borderColor":"var(--surface-border, #e2e8f0)"},"children":[["$","div",null,{"className":"h-5 w-40 rounded bg-slate-200"}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-4 gap-3","children":[["$","div",null,{"className":"h-10 rounded bg-slate-100"}],["$","div",null,{"className":"h-10 rounded bg-slate-100"}],["$","div",null,{"className":"h-10 rounded bg-slate-100"}],["$","div",null,{"className":"h-10 rounded bg-slate-200"}]]}]]}]
+1a:["$","div",null,{"className":"rounded-lg border overflow-hidden","style":{"backgroundColor":"var(--surface-card, #ffffff)","borderColor":"var(--surface-border, #e2e8f0)"},"children":[["$","div",null,{"className":"p-4 border-b border-slate-100 flex items-center justify-between","children":[["$","div",null,{"className":"h-5 w-44 rounded bg-slate-200"}],["$","div",null,{"className":"h-4 w-20 rounded bg-slate-100"}]]}],["$","div",null,{"className":"p-4 space-y-3","children":[["$","div","0",{"className":"h-11 w-full rounded bg-slate-100"}],["$","div","1",{"className":"h-11 w-full rounded bg-slate-100"}],["$","div","2",{"className":"h-11 w-full rounded bg-slate-100"}],["$","div","3",{"className":"h-11 w-full rounded bg-slate-100"}]]}]]}]
+1b:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3f22vn_dsdguk.js","async":true}]],["$","$L2e",null,{"Component":"$30","slots":{"children":["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}]}]},"serverProvidedParams":{"params":{},"promises":["$@31"]}}]]}]
+1e:["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}]}]]}]
+22:["$","$1","c",{"children":[["$","$L32",null,{"Component":"$37","serverProvidedParams":{"searchParams":{},"params":"$1b:props:children:1:props:serverProvidedParams:params","promises":["$@38","$@39"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1thrzb4koxj0z.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/21yi8do83p9ou.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2sv797ru7kx31.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1_ril5d9q5l-u.js","async":true}]],["$","$L3a",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]]}]
+14:300
+31:"$1b:props:children:1:props:serverProvidedParams:params"
+38:{}
+39:"$1b:props:children:1:props:serverProvidedParams:params"
+3b:null
+2c:true
+14:C
+2b:0
+1f:"$undefined"
+13:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+1c:"$undefined"

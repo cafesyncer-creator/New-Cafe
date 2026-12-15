@@ -1,0 +1,43 @@
+{
+  "name": "cafesync",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@10.8.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "build:seq": "node scripts/build-seq.mjs",
+    "build:seq:webpack": "node scripts/build-seq.mjs --webpack",
+    "start:all": "node scripts/serve-all.mjs",
+    "build:master": "npm run build --workspace=master",
+    "build:admin": "npm run build --workspace=admin",
+    "build:shop": "npm run build --workspace=shop",
+    "dev": "node scripts/dev-all.mjs",
+    "dev:turbo": "turbo dev",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "seed": "tsx scripts/seed.ts",
+    "seed:sql": "tsx scripts/generate-seed-sql.ts",
+    "create-users": "tsx scripts/create-test-users.ts"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^20",
+    "dotenv": "^18.0.10",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.23.15",
+    "turbo": "^2.11.11",
+    "typescript": "^5"
+  },
+  "optionalDependencies": {
+    "lightningcss-linux-x64-gnu": "1.33.0",
+    "lightningcss-linux-x64-musl": "1.33.0",
+    "@tailwindcss/oxide-linux-x64-gnu": "4.3.5",
+    "@tailwindcss/oxide-linux-x64-musl": "4.3.5"
+  }
+}

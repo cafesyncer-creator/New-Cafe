@@ -1,0 +1,1 @@
+when i created the  shop manager profile and try to login in the admin panel  the website shows providedscreenshot error so make the login work properly andalso provide the query to run in the su[abase to update 

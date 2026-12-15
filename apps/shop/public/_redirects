@@ -1,0 +1,11 @@
+/login                /login/index.html                     200
+/login/               /login/index.html                     200
+/login/snaxia         /login/snaxia/index.html              200
+/login/snaxia/        /login/snaxia/index.html              200
+/login/roast-and-brew /login/roast-and-brew/index.html      200
+/login/roast-and-brew/ /login/roast-and-brew/index.html     200
+/login/chai-craft     /login/chai-craft/index.html          200
+/login/chai-craft/    /login/chai-craft/index.html          200
+/login/*              /login/_placeholder/index.html        200
+/shop                 /shop/index.html                      200
+/shop/                /shop/index.html                      200

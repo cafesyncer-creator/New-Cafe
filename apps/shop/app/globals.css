@@ -1,0 +1,285 @@
+@import "tailwindcss";
+@source "../../../packages/shared/src/components";
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Brand Primary & Secondary Defaults (Cafe Amber/Orange) */
+    --brand-primary: #ea580c;
+    --brand-secondary: #9a3412;
+    --brand-accent: #f59e0b;
+    --brand-primary-rgb: 234, 88, 12;
+    --brand-primary-foreground: #ffffff;
+    --brand-ink: #ea580c;
+    --brand-banner-foreground: #ffffff;
+    --brand-50: #fff7ed;
+    --brand-100: #ffedd5;
+    --brand-200: #fed7aa;
+    --brand-300: #fdba74;
+    --brand-400: #fb923c;
+    --brand-500: #ea580c;
+    --brand-600: #c2410c;
+    --brand-700: #9a3412;
+    --brand-800: #7c2d12;
+    --brand-900: #431407;
+
+    --radius-card: 0.5rem;
+    --radius-btn: 0.5rem;
+    --radius-input: 0.5rem;
+    --font-brand: system-ui, -apple-system, sans-serif;
+
+    --surface-bg: #f8fafc;
+    --surface-card: #ffffff;
+    --surface-text: #0f172a;
+    --surface-muted: #f1f5f9;
+    --surface-muted-text: #64748b;
+    --surface-border: #e2e8f0;
+
+    --sidebar-bg: #ffffff;
+    --sidebar-text: #334155;
+    --sidebar-muted-text: #64748b;
+    --sidebar-border: #e2e8f0;
+    --sidebar-active-bg: #fff7ed;
+    --sidebar-active-text: #ea580c;
+    --sidebar-hover-bg: #f1f5f9;
+
+    --table-header-bg: #f8fafc;
+    --table-header-text: #64748b;
+
+    --chart-1: #ea580c;
+    --chart-2: #9a3412;
+    --chart-3: #f59e0b;
+    --chart-4: #fdba74;
+
+    --primary: 24.6 95% 53.1%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 24.6 95% 53.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 24.6 95% 53.1%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 24.6 95% 53.1%;
+  }
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Custom utility classes for brand theme integration */
+.bg-brand-primary {
+  background-color: var(--brand-primary);
+  color: var(--brand-primary-foreground);
+}
+
+.text-brand-primary {
+  color: var(--brand-ink, var(--brand-primary));
+}
+
+.border-brand-primary {
+  border-color: var(--brand-primary);
+}
+
+.focus-brand-ring:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+/* ============================================================================
+   WHITE-LABEL BRAND PORTAL SCOPE (/admin, /shop, /login/[slug])
+   Notice: /master does NOT use .brand-portal-root so Master remains neutral.
+   ============================================================================ */
+.brand-portal-root {
+  font-family: var(--font-brand, system-ui, -apple-system, sans-serif);
+  background-color: var(--surface-bg, #f8fafc);
+  color: var(--surface-text, #0f172a);
+}
+
+.brand-portal-root *:focus-visible {
+  outline-color: var(--brand-primary);
+  --tw-ring-color: var(--brand-primary);
+}
+
+/* Dynamic brand tint ramp overrides for existing feature components */
+.brand-portal-root .bg-orange-50,
+.brand-portal-root .bg-orange-50\/30,
+.brand-portal-root .bg-orange-50\/50,
+.brand-portal-root .bg-orange-50\/60 {
+  background-color: var(--brand-50) !important;
+}
+
+.brand-portal-root .bg-orange-100,
+.brand-portal-root .hover\:bg-orange-100:hover {
+  background-color: var(--brand-100) !important;
+}
+
+.brand-portal-root .text-orange-800,
+.brand-portal-root .text-orange-950 {
+  color: var(--brand-800) !important;
+}
+
+.brand-portal-root .border-orange-200,
+.brand-portal-root .border-orange-200\/60 {
+  border-color: var(--brand-200) !important;
+}
+
+/* Auto-adapt white text on light brand primaries */
+.brand-portal-root [class*="var(--brand-primary"].text-white {
+  color: var(--brand-primary-foreground, #ffffff) !important;
+}
+
+/* Theme radius applies to buttons & form controls ONLY.
+   PDF previews, report cards, tables, and modals always keep a small radius (<= 8px). */
+.brand-portal-root button:not(.no-brand-radius):not(.rounded-full):not([role="tab"]),
+.brand-portal-root .brand-btn {
+  border-radius: var(--radius-btn, 0.5rem);
+}
+
+.brand-portal-root input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="file"]):not(.no-brand-radius),
+.brand-portal-root select:not(.no-brand-radius),
+.brand-portal-root textarea:not(.no-brand-radius) {
+  border-radius: var(--radius-input, 0.5rem);
+}
+
+.brand-portal-root .pdf-preview-sheet,
+.brand-portal-root .report-card-surface {
+  border-radius: 6px !important;
+}
+
+/* Brand Table Headers */
+.brand-portal-root table thead tr {
+  background-color: var(--table-header-bg, #f8fafc);
+}
+
+.brand-portal-root table thead th {
+  color: var(--table-header-text, #475569);
+}
+
+/* Compact Density Adjustments */
+.brand-portal-root[data-brand-density="compact"] main {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.brand-portal-root[data-brand-density="compact"] table td,
+.brand-portal-root[data-brand-density="compact"] table th {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}
+
+/* Dark Mode Portal Surface Overrides (only affects surfaces, preserves colors/logos/fonts) */
+.brand-portal-root[data-brand-mode="dark"] {
+  background-color: #0b1120;
+  color: #f8fafc;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .bg-white,
+.brand-portal-root[data-brand-mode="dark"] .bg-white\/95 {
+  background-color: #111827 !important;
+  color: #f8fafc;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .bg-slate-50,
+.brand-portal-root[data-brand-mode="dark"] .bg-slate-50\/50,
+.brand-portal-root[data-brand-mode="dark"] .bg-slate-50\/75,
+.brand-portal-root[data-brand-mode="dark"] .bg-slate-50\/80 {
+  background-color: #162032 !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .text-slate-900,
+.brand-portal-root[data-brand-mode="dark"] .text-slate-950,
+.brand-portal-root[data-brand-mode="dark"] .text-slate-800 {
+  color: #f8fafc !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .text-slate-700,
+.brand-portal-root[data-brand-mode="dark"] .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .text-slate-500,
+.brand-portal-root[data-brand-mode="dark"] .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .border-slate-200,
+.brand-portal-root[data-brand-mode="dark"] .border-slate-300,
+.brand-portal-root[data-brand-mode="dark"] .border-slate-100 {
+  border-color: #1e293b !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .divide-slate-100 > :not(:last-child) {
+  border-color: #1e293b !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] .bg-orange-50,
+.brand-portal-root[data-brand-mode="dark"] .bg-orange-50\/30,
+.brand-portal-root[data-brand-mode="dark"] .bg-orange-100 {
+  background-color: rgba(var(--brand-primary-rgb), 0.16) !important;
+}
+
+.brand-portal-root[data-brand-mode="dark"] input,
+.brand-portal-root[data-brand-mode="dark"] select,
+.brand-portal-root[data-brand-mode="dark"] textarea {
+  background-color: #0f172a;
+  color: #f8fafc;
+  border-color: #334155;
+}
+

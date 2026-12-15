@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/15lcls_pmbcq5.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/brand/cafesync-icon-192.png","image"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":"theme","h":96,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"11111111-1111-1111-1111-222222222222","s":["detail","theme"]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"brands","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"master","h":100,"c":"$Q2"}]]
+0:{"b":"qX6csoe8PdgERBSmm3Lue","t":{"t":{"s":"","h":88,"c":"$Q1"}}}

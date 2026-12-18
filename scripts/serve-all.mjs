@@ -24,11 +24,18 @@ const MIME_TYPES = {
   '.txt': 'text/plain; charset=utf-8',
 };
 
-const APPS = [
-  { name: 'Master Portal', port: Number(process.env.MASTER_PORT || 3000), dir: path.join(ROOT_DIR, 'apps', 'master', 'out') },
-  { name: 'Brand Admin Portal', port: Number(process.env.ADMIN_PORT || 3001), dir: path.join(ROOT_DIR, 'apps', 'admin', 'out') },
-  { name: 'Shop Manager Portal', port: Number(process.env.SHOP_PORT || 3002), dir: path.join(ROOT_DIR, 'apps', 'shop', 'out') },
+const ALL_APPS = [
+  { key: 'master', name: 'Master Portal', port: Number(process.env.MASTER_PORT || 3000), dir: path.join(ROOT_DIR, 'apps', 'master', 'out') },
+  { key: 'admin', name: 'Brand Admin Portal', port: Number(process.env.ADMIN_PORT || 3001), dir: path.join(ROOT_DIR, 'apps', 'admin', 'out') },
+  { key: 'shop', name: 'Shop Manager Portal', port: Number(process.env.SHOP_PORT || 3002), dir: path.join(ROOT_DIR, 'apps', 'shop', 'out') },
 ];
+
+const appFlag = process.argv.find((arg) => arg.startsWith('--app='))?.split('=')[1]?.toLowerCase();
+const APPS = appFlag ? ALL_APPS.filter((a) => a.key === appFlag) : ALL_APPS;
+if (APPS.length === 0) {
+  console.error(`Unknown --app=${appFlag}. Expected one of: master, admin, shop.`);
+  process.exit(1);
+}
 
 function resolveStaticFile(outDir, reqUrl) {
   let cleanPath = '/';

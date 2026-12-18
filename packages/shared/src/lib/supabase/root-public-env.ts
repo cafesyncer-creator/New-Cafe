@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
 function parseEnvFile(filePath: string): Record<string, string> {
@@ -64,4 +65,26 @@ export function loadMonorepoPublicEnv(appDir: string): Record<string, string> {
   }
 
   return publicEnv;
+}
+
+/**
+ * Returns all local IPv4 addresses plus localhost entries so `next dev`
+ * permits HMR, font, and chunk requests when opened via any LAN/Network URL.
+ */
+export function getAllowedDevOrigins(): string[] {
+  const origins = new Set<string>(['localhost', '127.0.0.1', '::1']);
+  try {
+    const interfaces = os.networkInterfaces();
+    for (const entries of Object.values(interfaces)) {
+      if (!entries) continue;
+      for (const info of entries) {
+        if (info.address && info.family === 'IPv4') {
+          origins.add(info.address);
+        }
+      }
+    }
+  } catch {
+    // Fallback gracefully to localhost origins
+  }
+  return Array.from(origins);
 }

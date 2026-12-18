@@ -11,6 +11,7 @@ import {
 } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
+import { copyTextToClipboard } from '@/lib/clipboard';
 import {
   Building2,
   Image as ImageIcon,
@@ -236,11 +237,12 @@ export function CreateBrandModal({ isOpen, onClose, onCreated }: CreateBrandModa
             <DialogFooter>
               <Button
                 variant="outline"
-                onClick={() => {
-                  navigator.clipboard.writeText(
+                onClick={async () => {
+                  const ok = await copyTextToClipboard(
                     `Brand Login URL: /login/${createdResult.slug}\nEmail: ${createdResult.adminEmail}\nPassword: ${createdResult.adminPass}`
                   );
-                  toast.success('Admin credentials copied to clipboard');
+                  if (ok) toast.success('Admin credentials copied to clipboard');
+                  else toast.error('Could not copy credentials automatically');
                   handleResetForm();
                 }}
                 className="w-full"

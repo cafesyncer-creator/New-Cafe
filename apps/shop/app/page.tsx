@@ -2,12 +2,22 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import { supabase } from '@/lib/supabase/client';
 
 export default function HomePage() {
   const router = useRouter();
 
   useEffect(() => {
-    router.replace('/login/');
+    let active = true;
+    supabase.auth.getSession().then(({ data }) => {
+      if (!active) return;
+      router.replace(data.session ? '/shop/' : '/login/');
+    }).catch(() => {
+      if (active) router.replace('/login/');
+    });
+    return () => {
+      active = false;
+    };
   }, [router]);
 
   return (

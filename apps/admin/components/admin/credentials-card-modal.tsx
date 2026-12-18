@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { getShopAppUrl } from '@/lib/supabase/config';
+import { copyTextToClipboard } from '@/lib/clipboard';
 
 export interface OneTimeCredentialsPayload {
   shopName: string;
@@ -60,12 +61,12 @@ export function CredentialsCardModal({
   ].join('\n');
 
   const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(shareText);
+    const copiedOk = await copyTextToClipboard(shareText);
+    if (copiedOk) {
       setCopied(true);
       toast.success('Credentials copied to clipboard');
       setTimeout(() => setCopied(false), 2000);
-    } catch {
+    } else {
       toast.error('Unable to copy automatically — please copy manually');
     }
   };

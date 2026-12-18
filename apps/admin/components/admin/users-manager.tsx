@@ -36,6 +36,7 @@ import {
 } from '@/app/admin/actions';
 import { toast } from 'sonner';
 import { formatCount } from '@/lib/calculations/format';
+import { copyTextToClipboard } from '@/lib/clipboard';
 import { DemoShop } from '@/lib/demo-admin-data';
 import {
   CredentialsCardModal,
@@ -107,10 +108,10 @@ export function UsersManager({
   };
 
   const handleCopyPassword = async (password: string) => {
-    try {
-      await navigator.clipboard.writeText(password);
+    const ok = await copyTextToClipboard(password);
+    if (ok) {
       toast.success('Password copied to clipboard');
-    } catch {
+    } else {
       toast.error('Could not copy password');
     }
   };

@@ -28,6 +28,7 @@ import {
   Copy,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { copyTextToClipboard } from '@/lib/clipboard';
 import { getAdminAppUrl } from '@/lib/supabase/config';
 import { resolveBrandLogoUrl, generateBrandSvgDataUri } from '@/lib/theme/brand-svg';
 import {
@@ -371,11 +372,12 @@ export function BrandDetailView({
               variant="outline"
               size="sm"
               className="h-7 px-2.5 text-[11px]"
-              onClick={() => {
+              onClick={async () => {
                 const slug = currentBrand.slug || slugifyBrandName(currentBrand.name);
                 const origin = getAdminAppUrl();
-                navigator.clipboard.writeText(`${origin}/login/${slug}`);
-                toast.success('Brand login link copied!');
+                const ok = await copyTextToClipboard(`${origin}/login/${slug}`);
+                if (ok) toast.success('Brand login link copied!');
+                else toast.error('Could not copy login link');
               }}
             >
               <Copy className="h-3 w-3 mr-1" />
@@ -741,9 +743,10 @@ export function BrandDetailView({
               </div>
               <DialogFooter>
                 <Button
-                  onClick={() => {
-                    navigator.clipboard.writeText(`Email: ${tempPassModal.email}\nPassword: ${tempPassModal.pass}`);
-                    toast.success('Copied to clipboard');
+                  onClick={async () => {
+                    const ok = await copyTextToClipboard(`Email: ${tempPassModal.email}\nPassword: ${tempPassModal.pass}`);
+                    if (ok) toast.success('Copied to clipboard');
+                    else toast.error('Could not copy credentials');
                     setTempPassModal(null);
                   }}
                   className="w-full bg-slate-900 text-white"

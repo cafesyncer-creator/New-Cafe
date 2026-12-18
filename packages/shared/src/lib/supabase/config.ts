@@ -20,15 +20,23 @@ export function isSupabaseConfigured(): boolean {
   return true;
 }
 
+function resolvePortalUrl(envValue: string | undefined, defaultPort: number): string {
+  if (envValue) return envValue;
+  if (typeof window !== 'undefined' && window.location?.hostname) {
+    return `${window.location.protocol}//${window.location.hostname}:${defaultPort}`;
+  }
+  return `http://localhost:${defaultPort}`;
+}
+
 export function getMasterAppUrl(): string {
-  return process.env.NEXT_PUBLIC_MASTER_APP_URL || 'http://localhost:3000';
+  return resolvePortalUrl(process.env.NEXT_PUBLIC_MASTER_APP_URL, 3000);
 }
 
 export function getAdminAppUrl(): string {
-  return process.env.NEXT_PUBLIC_ADMIN_APP_URL || 'http://localhost:3001';
+  return resolvePortalUrl(process.env.NEXT_PUBLIC_ADMIN_APP_URL, 3001);
 }
 
 export function getShopAppUrl(): string {
-  return process.env.NEXT_PUBLIC_SHOP_APP_URL || 'http://localhost:3002';
+  return resolvePortalUrl(process.env.NEXT_PUBLIC_SHOP_APP_URL, 3002);
 }
 

@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
+import { copyTextToClipboard } from '@/lib/clipboard';
 import { useRouter } from 'next/navigation';
 import {
   ArrowLeft,
@@ -420,9 +421,10 @@ export function ThemeStudioClient({
               variant="outline"
               size="sm"
               className="h-7 px-2 text-[11px]"
-              onClick={() => {
-                navigator.clipboard.writeText(`${getAdminAppUrl()}/login/${draftSlug}`);
-                toast.success('Copied login link!');
+              onClick={async () => {
+                const ok = await copyTextToClipboard(`${getAdminAppUrl()}/login/${draftSlug}`);
+                if (ok) toast.success('Copied login link!');
+                else toast.error('Could not copy login link');
               }}
             >
               <Copy className="h-3 w-3 mr-1" />

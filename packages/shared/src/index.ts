@@ -29,6 +29,7 @@ export * from './components/shared/powered-by-footer';
 
 // Libs
 export * from './lib/utils';
+export * from './lib/clipboard';
 export * from './lib/auth';
 export * from './lib/passwords';
 export * from './lib/demo-data';

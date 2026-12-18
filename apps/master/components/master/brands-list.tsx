@@ -26,6 +26,7 @@ import { toggleBrandStatusAction } from '@/app/master/actions';
 import { slugifyBrandName } from '@/lib/theme/presets';
 import { resolveBrandLogoUrl, generateBrandSvgDataUri } from '@/lib/theme/brand-svg';
 import { getAdminAppUrl } from '@/lib/supabase/config';
+import { copyTextToClipboard } from '@/lib/clipboard';
 
 interface BrandsListProps {
   initialBrands: DemoMasterBrand[];
@@ -237,11 +238,12 @@ export function BrandsList({ initialBrands }: BrandsListProps) {
                 </div>
                 <button
                   type="button"
-                  onClick={() => {
+                  onClick={async () => {
                     const origin = getAdminAppUrl();
                     const url = `${origin}/login/${brand.slug || slugifyBrandName(brand.name)}`;
-                    navigator.clipboard.writeText(url);
-                    toast.success('Brand login link copied!');
+                    const ok = await copyTextToClipboard(url);
+                    if (ok) toast.success('Brand login link copied!');
+                    else toast.error('Could not copy login link');
                   }}
                   className="text-slate-500 hover:text-slate-900 shrink-0 cursor-pointer"
                   title="Copy branded login URL"

@@ -45,6 +45,7 @@ import {
 } from '@/app/admin/actions';
 import { toast } from 'sonner';
 import { formatINR } from '@/lib/calculations/currency';
+import { copyTextToClipboard } from '@/lib/clipboard';
 import {
   generateReadablePassword,
   slugifyUsername,
@@ -519,8 +520,12 @@ export function ShopsList({ initialShops, brandSlug = 'brand' }: ShopsListProps)
                               <button
                                 type="button"
                                 onClick={async () => {
-                                  await navigator.clipboard.writeText(mgr.manager_password!);
-                                  toast.success('Password copied');
+                                  const ok = await copyTextToClipboard(mgr.manager_password!);
+                                  if (ok) {
+                                    toast.success('Password copied');
+                                  } else {
+                                    toast.error('Could not copy password');
+                                  }
                                 }}
                                 className="p-0.5 text-slate-400 hover:text-slate-700 cursor-pointer"
                                 title="Copy password"

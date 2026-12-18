@@ -1,8 +1,9 @@
 import type { NextConfig } from "next";
-import { loadMonorepoPublicEnv } from "../../packages/shared/src/lib/supabase/root-public-env";
+import { loadMonorepoPublicEnv, getAllowedDevOrigins } from "../../packages/shared/src/lib/supabase/root-public-env";
 
 const nextConfig: NextConfig = {
   env: loadMonorepoPublicEnv(__dirname),
+  allowedDevOrigins: getAllowedDevOrigins(),
   output: "export",
   images: {
     unoptimized: true,

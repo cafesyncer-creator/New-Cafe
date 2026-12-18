@@ -6,6 +6,7 @@
 // ==============================================================================
 
 import React, { useState, useRef, useEffect } from 'react';
+import { copyTextToClipboard } from '@/lib/clipboard';
 import {
   Archive,
   Download,
@@ -471,11 +472,15 @@ export function BackupView({
     );
   };
 
-  const handleCopyPassword = (id: string, text: string) => {
-    navigator.clipboard.writeText(text);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 2000);
-    toast.success('Password copied to clipboard');
+  const handleCopyPassword = async (id: string, text: string) => {
+    const ok = await copyTextToClipboard(text);
+    if (ok) {
+      setCopiedId(id);
+      setTimeout(() => setCopiedId(null), 2000);
+      toast.success('Password copied to clipboard');
+    } else {
+      toast.error('Could not copy password');
+    }
   };
 
   // ----------------------------------------------------------------------------

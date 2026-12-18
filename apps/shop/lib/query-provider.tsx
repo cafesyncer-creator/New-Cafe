@@ -9,8 +9,9 @@ export function ReactQueryProvider({ children }: { children: React.ReactNode }) 
       new QueryClient({
         defaultOptions: {
           queries: {
-            staleTime: 1000 * 30,
-            refetchOnWindowFocus: false,
+            staleTime: 1000 * 15,
+            refetchOnWindowFocus: true,
+            refetchOnReconnect: true,
           },
         },
       })
